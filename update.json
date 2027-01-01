@@ -1,1 +1,1 @@
-{"versionCode": 42, "versionName": "3.21", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ip-purity-update/main/IP_Purity_v3.21.apk", "sha256": "b6af632a295d456545bc8be1156f400436a5537cfb914f124a50cfd71b4bfba6", "notes": "去掉浏览器另一条探测通道，出口只认网页请求回显（回显源+大站回显并行竞速）；网页全被拦明确报没识别到并汇总失败分类，不拿别的地址充出口。泄露检测去掉对应行，其余不变。"}
+{"versionCode": 43, "versionName": "3.22", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ip-purity-update/main/IP_Purity_v3.22.apk", "sha256": "e597cda9c27e863ab461b1d51a415c8d09f16bf84bd6b8683ce53e09e74d06a0", "notes": "检查过程全部隐藏，只显示结果"}

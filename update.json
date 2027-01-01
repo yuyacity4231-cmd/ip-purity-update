@@ -1,1 +1,1 @@
-{"versionCode": 40, "versionName": "3.19", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ip-purity-update/main/IP_Purity_v3.19.apk", "sha256": "32893cb666701d029b370717059ce7906a3c3379e2eba0f99b7a8edcaf59c989", "notes": "权威机构。"}
+{"versionCode": 41, "versionName": "3.20", "apkUrl": "https://raw.githubusercontent.com/yuyacity4231-cmd/ip-purity-update/main/IP_Purity_v3.20.apk", "sha256": "3d80ce3e976f9c216c9a19c8b7823c8c3b166bce285e7c30ec7f381cc94c3bb2", "notes": "出口识别改全部通道并行竞速：回显源+大站出口回显+直连探测一起跑，5秒定案；网页与直连分开计票，直连地址标注通道测下去；修页面一边定论一边未识别；提示分流下各站出口可能不同"}
